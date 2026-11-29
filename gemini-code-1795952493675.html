@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Oma Nimi – Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Ylänavigaatio -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">OmaBrändi</a>
+      <nav class="nav-links">
+        <a href="#who">Kuka?</a>
+        <a href="#projects">Projektit</a>
+        <a href="#contact">Yhteys</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero / Esittelyosio -->
+    <section id="who" class="hero container">
+      <div class="hero-grid">
+        <div class="hero-visual">
+          <!-- Korvaa tämä omalla kuvallasi tai kuvituksellasi -->
+          <div class="avatar-placeholder">Kuvitus / Kuva</div>
+        </div>
+        <div class="hero-text">
+          <h1>Moi! Olen [Nimesi].</h1>
+          <p class="dialogue-q">“Kuka tarkalleen?”</p>
+          <p>
+            Aivan – [Koko Nimesi]. Opiskelen [alaa] [oppilaitoksessa] ja rakennan 
+            digitaalisia palveluita, muotoilua sekä projekteja, jotka yhdistävät 
+            teknologian ja liiketoiminnan.
+          </p>
+          <p>
+            Välillä innostun myös muista luovista kokeiluista. Kun saan hullun idean, 
+            se on pakko toteuttaa – mitä villimpi, sitä parempi!
+          </p>
+          <p class="dialogue-q">“Kuulostaa kivalta, mutta osaako tämä tyyppi oikeasti tehdä jotain?”</p>
+          <p>No... ehkä pari juttua. Tässä muutama niistä.</p>
+          <a href="#projects" class="scroll-down" aria-label="Siirry projekteihin">⌄</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projektit-osio -->
+    <section id="projects" class="projects container">
+      
+      <!-- Projekti 1: Media vasemmalla, teksti oikealla -->
+      <article class="project-card">
+        <div class="project-media">
+          <div class="media-box">Video tai kuva projektista 1</div>
+        </div>
+        <div class="project-info">
+          <h2>Projekti Yksi</h2>
+          <p class="project-meta">2025 – Figma, HTML, CSS, JS</p>
+          <p class="project-desc">
+            Lyhyt ja ytimekäs kuvaus siitä, mikä ongelma ratkaistiin ja millainen 
+            lopputulos syntyi. Kerro myös mahdollisesta tiimistä tai saavutuksista.
+          </p>
+          <p class="project-team">Tiimi: Oma Nimi, Kaveri Yksi, Kaveri Kaksi</p>
+          <div class="project-links">
+            <a href="#" class="btn-link">Katso video &gt;</a>
+            <a href="#" class="btn-link">Vieraile sivustolla &gt;</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Projekti 2: Teksti vasemmalla, media oikealla (reverse) -->
+      <article class="project-card reverse">
+        <div class="project-media">
+          <div class="media-box">Video tai kuva projektista 2</div>
+        </div>
+        <div class="project-info">
+          <h2>Projekti Kaksi</h2>
+          <p class="project-meta">2024 – Tuotesuunnittelu, UI/UX</p>
+          <p class="project-desc">
+            Kuvaus toisesta projektista. Vuorotteleva asettelu pitää pitkän 
+            yksisivuisen portfolion visuaalisesti mielenkiintoisena selata.
+          </p>
+          <div class="project-links">
+            <a href="#" class="btn-link">Tutustu projektiin &gt;</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Projekti 3: Media vasemmalla, teksti oikealla -->
+      <article class="project-card">
+        <div class="project-media">
+          <div class="media-box">Video tai kuva projektista 3</div>
+        </div>
+        <div class="project-info">
+          <h2>Projekti Kolme</h2>
+          <p class="project-meta">2023 – 3D-mallinnus, Blender</p>
+          <p class="project-desc">
+            Voit lisätä näitä projektikortteja allekkain niin monta kuin haluat 
+            kopioimalla <code>&lt;article class="project-card"&gt;</code> -lohkon.
+          </p>
+          <div class="project-links">
+            <a href="#" class="btn-link">Katso YouTubessa &gt;</a>
+          </div>
+        </div>
+      </article>
+
+    </section>
+  </main>
+
+  <!-- Yhteystiedot / Footer -->
+  <footer id="contact" class="footer">
+    <div class="container footer-grid">
+      <div class="footer-visual">
+        <div class="avatar-placeholder small">Kuvitus</div>
+      </div>
+      <div class="footer-content">
+        <h2>“Vakuuttavaa. Mistä voin kysyä lisää?”</h2>
+        <p class="subtitle">Vaikka suoraan tästä.</p>
+        <div class="social-links">
+          <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+          <a href="mailto:nimi@esimerkki.fi">Sähköposti</a>
+          <a href="https://t.me/" target="_blank">Telegram</a>
+        </div>
+        <div class="copyright">
+          <p>© OmaBrändi 2026</p>
+          <p class="tagline">Tämä ei ole harjoitus.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
