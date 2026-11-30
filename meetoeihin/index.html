@@ -11,16 +11,11 @@
   <!-- Ylänavigaatio -->
   <header class="navbar">
     <div class="container nav-content">
-      <a href="#" class="logo">Elias</a>
+      <a href="index.html" class="logo">Elias</a>
       <nav class="nav-links">
-        <a href="#who" data-i18n="nav_who">Kuka?</a>
-        <a href="#projects" data-i18n="nav_projects">Projektit</a>
-        <a href="#contact" data-i18n="nav_contact">Yhteys</a>
-        <div class="lang-switch" role="group" aria-label="Kielivalinta">
-          <button type="button" class="lang-btn active" data-lang="fi" onclick="setLanguage('fi')">FI</button>
-          <span class="lang-divider">/</span>
-          <button type="button" class="lang-btn" data-lang="en" onclick="setLanguage('en')">EN</button>
-        </div>
+        <a href="#who">Kuka?</a>
+        <a href="#projects">Teemat</a>
+        <a href="#contact">Yhteys</a>
       </nav>
     </div>
   </header>
@@ -30,101 +25,99 @@
     <section id="who" class="hero container">
       <div class="hero-grid">
         <div class="hero-visual">
-          <!-- Seisova hahmo ilman laatikkoa, sulautuu suoraan taustaan -->
-          <img src="fotoja/profiili.jpeg" alt="Kuvitus Eliaksesta haalareissa ja sauvan kanssa" data-i18n-alt="hero_img_alt" class="standing-character">
+          <img src="fotoja/peace.jpeg" alt="Kuvitus Eliaksesta haalareissa ja sauvan kanssa" class="standing-character">
         </div>
         <div class="hero-text">
-          <h1 data-i18n="hero_title">Heipsun! Elias täällä.</h1>
-          <p class="dialogue-q" data-i18n="hero_q1">Joku päräyttävä juttu</p>
-          <p data-i18n="hero_p1">
+          <h1>Heipsuli! Elias täällä.</h1>
+          <p class="dialogue-q">Joku päräyttävä juttu</p>
+          <p>
             esittely 1
           </p>
-          <p data-i18n="hero_p2">
+          <p>
             esittely 2
           </p>
-          <p data-i18n="hero_p3">
-            esittely 3
+          <p>
+            Ah sorry, kiltaidentiteetti paljastuu näissä kuvissa, mutta oisitte te varmaan sen stalkannu jostain muutenki...
           </p>
-          <p class="dialogue-q" data-i18n="hero_q2">Uus päräyttävä juttu, jotain konkretiaa ehkä</p>
-          <p data-i18n="hero_p4">katotaan löytyykö...</p>
-          <a href="#projects" class="scroll-down" aria-label="Siirry projekteihin" data-i18n-aria="scroll_aria">⌄</a>
+          <p class="dialogue-q">Uus päräyttävä juttu, jotain konkretiaa ehkä</p>
+          <p>katotaan löytyykö...</p>
+          <a href="#projects" class="scroll-down" aria-label="Siirry teemoihin">⌄</a>
         </div>
       </div>
     </section>
 
-    <!-- Projektit-osio -->
+    <!-- Teemat / Osioiden esittelyt -->
     <section id="projects" class="projects container">
       
-      <!-- Projekti 1: Video (HSL.mov) vasemmalla, teksti oikealla -->
+      <!-- Osio 1 -->
       <article class="project-card">
         <div class="project-media">
           <div class="media-box">
-            <video autoplay loop muted playsinline>
-              <source src="fotoja/HSL.mov" type="video/mp4">
-              <source src="fotoja/HSL.mov" type="video/quicktime">
-              <span data-i18n="video_fallback">Selaimesi ei tue videotoistoa.</span>
-            </video>
+            <img src="fotoja/iuvenis.jpeg" alt="Iuvenis in aeternum">
           </div>
         </div>
         <div class="project-info">
-          <h2 data-i18n="p1_title">Iuvenis in aeternum</h2>
+          <h2>Iuvenis in aeternum</h2>
           <p class="project-meta">Se on asenne ja elämäntapa</p>
-          <p class="project-desc" data-i18n="p1_desc">
-            Pientä esittelyä vielä itestäni ja millanen tj:läinen olisin. ehkä alasivut näille osioille
+          <p class="project-desc">
+            Pientä esittelyä vielä itestäni ja millanen tj:läinen olisin. Klikkaa alta lukemaan pidempi versio ajatuksistani.
           </p>
           <div class="project-links">
-            <a href="https://katseylos.vercel.app/" target="_blank" rel="noopener" class="btn-link" data-i18n="p1_link">Saa käydä vakoilemassa &gt;</a>
+            <a href="iuvenis.html" class="btn-link">Lue lisää tästä osiosta &gt;</a>
           </div>
         </div>
       </article>
 
-      <!-- Projekti 2: Teksti vasemmalla, media oikealla (reverse) -->
+      <!-- Osio 2 (reverse) -->
       <article class="project-card reverse">
         <div class="project-media">
           <div class="media-box">
-            <img src="fotoja/kippari.jpg" alt="Kuvakaappaus projektista 2" data-i18n-alt="p2_img_alt">
+            <img src="fotoja/kippari.jpg" alt="Mitä ja miten edistäisin TJ:ssä">
           </div>
         </div>
         <div class="project-info">
-          <h2 data-i18n="p2_title">Vastaus kysymykseen 1</h2>
-          <p class="project-meta">2026-2027</p>
-          <p class="project-desc" data-i18n="p2_desc">
+          <h2>Mitä ja miten edistäisin TJ:ssä?</h2>
+          <p class="project-meta">2026–2027</p>
+          <p class="project-desc">
             Jos tämän vapaaehtoistöistä hupaisimman naamioi pöhinäsanoihin, niin opettaahan tää homma ihan
             todella paljon tapahtumatuotantoa, projektinhallintaa, johtamista ja tiimityötä. Niitä, jos jotain ainakin osaan!
           </p>
+          <div class="project-links">
+            <a href="edistaminen.html" class="btn-link">Katso tarkemmat suunnitelmat &gt;</a>
+          </div>
         </div>
       </article>
 
-      <!-- Projekti 3: Media vasemmalla, teksti oikealla -->
+      <!-- Osio 3 -->
       <article class="project-card">
         <div class="project-media">
           <div class="media-box">
-            <img src="fotoja/amek.jpeg" alt="Kuvakaappaus projektista 3" data-i18n-alt="p3_img_alt">
+            <img src="fotoja/amek.jpeg" alt="Minä? Mitä? Miks?">
           </div>
         </div>
         <div class="project-info">
-          <h2 data-i18n="p3_title">Vastaus kysymykseen 2</h2>
-          <p class="project-meta" data-i18n="p3_meta">Pitkin poikin</p>
-          <p class="project-desc" data-i18n="p3_desc">
-            Onpahan tullut käsiteltyä massadataa Merivoimille, väännettyä muttereita ilmavoimille ja optimoitua tilausten käsittelyä Airamille. Tarkemmat tiedot löytyypi linkkarista.
+          <h2>Minä? Mitä? Miks?</h2>
+          <p class="project-meta">Olen valmis antamaan kaikkeni</p>
+          <p class="project-desc">
+            plimplamplomplum — lyhyesti tiivistettynä taustani, motivaationi ja miksi juuri minä sopisin tähän hommaan.
           </p>
           <div class="project-links">
-            <a href="https://www.linkedin.com/in/elias-lumiaho/" target="_blank" rel="noopener" class="btn-link" data-i18n="p3_link">Katsopas sieltä &gt;</a>
+            <a href="mina.html" class="btn-link">Tutustu taustoihin tarkemmin &gt;</a>
           </div>
         </div>
       </article>
 
-      <!-- Osio 4: Pelkkä tekstiosio tehostetulla otsikolla (ilman kuvaa) -->
+      <!-- Osio 4: Pelkkä tekstiosio tehostetulla otsikolla -->
       <article class="project-card text-only">
         <div class="project-info">
-          <span class="project-highlight-tag" data-i18n="p4_tag">Miksi minä? Miksi edes haen?</span>
-          <h2 data-i18n="p4_title">Noniin otetaanpas hetki vakavasti</h2>
-          <p class="project-desc" data-i18n="p4_desc1">
+          <span class="project-highlight-tag">Miksi minä? Miksi edes haen?</span>
+          <h2>Noniin otetaanpas hetki vakavasti</h2>
+          <p class="project-desc">
             Koulun kurssit ovat lopulta opettaneet vain tämän kaltaisen staattisen portfoliosivun askartelua. 
             Haluaisin vilpittömästi jonakin päivänä väittää, että osaan väkertää jotakin oikeasti toimivaa ja hyödyllistä.
             Sitä Saunasense vaikuttaa olevan, joten olis lysti päästä tiimiin mukaan puuhailemaan!
           </p>
-          <p class="project-desc" data-i18n="p4_desc2">
+          <p class="project-desc">
             Tässäpä siis tarjolla eräänlainen multitaskailija, hommailija ja innostuja. Toki myös vahva sauna-enjoyer...
           </p>
         </div>
@@ -137,202 +130,17 @@
   <footer id="contact" class="footer">
     <div class="container footer-grid">
       <div class="footer-visual">
-        <img src="fotoja/profiili2.jpeg" alt="Kuvitus Eliaksesta" data-i18n-alt="footer_img_alt" class="standing-character footer-character">
+        <img src="fotoja/profiili2.jpeg" alt="Kuvitus Eliaksesta" class="standing-character footer-character">
       </div>
       <div class="footer-content">
-        <h2 data-i18n="footer_title">Joops, sitte nää perusjutut</h2>
+        <h2>Emmää tiiä onks mulla oikein muuta...</h2>
         
         <div class="social-links">
           <a href="https://www.linkedin.com/in/elias-lumiaho/" target="_blank" rel="noopener">LinkedIn</a>
-          
-          <!-- Avautuva sähköpostilaatikko -->
-          <div class="contact-card-toggle" id="email-card">
-            <button type="button" class="toggle-trigger" onclick="toggleContact('email-card')" data-i18n="btn_email">Sähköposti</button>
-            <div class="expanded-content">
-              <span class="contact-label" data-i18n="label_email">Sähköposti</span>
-              <strong class="contact-value">elias.lumiaho@gmail.com</strong>
-              <div class="contact-actions">
-                <button type="button" class="copy-btn" onclick="copyText('elias.lumiaho@gmail.com', this)" data-i18n="btn_copy">Kopioi</button>
-                <button type="button" class="close-btn" onclick="toggleContact('email-card')" aria-label="Sulje" data-i18n-aria="btn_close">✕</button>
-              </div>
-            </div>
-          </div>
-
-          <!-- Avautuva puhelinnumerolaatikko -->
-          <div class="contact-card-toggle" id="phone-card">
-            <button type="button" class="toggle-trigger" onclick="toggleContact('phone-card')" data-i18n="btn_phone">Puhelin</button>
-            <div class="expanded-content">
-              <span class="contact-label" data-i18n="label_phone">Puhelinnumero</span>
-              <strong class="contact-value">+358 44 535 3545</strong>
-              <div class="contact-actions">
-                <button type="button" class="copy-btn" onclick="copyText('+358 44 535 3545', this)" data-i18n="btn_copy">Kopioi</button>
-                <button type="button" class="close-btn" onclick="toggleContact('phone-card')" aria-label="Sulje" data-i18n-aria="btn_close">✕</button>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="copyright">
-          <p data-i18n="copy_1">© Tärkein inspiraatio visuaaliseen ilmeeseen ja intertekstuaalinen viittaus: konstanen.fi</p>
-          <p data-i18n="copy_2">Sivuston tuottamiseen on käytetty viimeisen illan aikapaineesta johtuen erilaisia vibe-työkaluja.</p>
-          <p data-i18n="copy_3">(Sivustoa on käytetty vain Harvian työnhakuun)</p>
         </div>
       </div>
     </div>
   </footer>
-
-  <!-- Skripti laatikoiden avaamiseen, kopiointiin ja kielenvaihtoon -->
-  <script>
-    const translations = {
-      fi: {
-        page_title: "Elias vailla töitä",
-        nav_who: "Kuka?",
-        nav_projects: "Projektit",
-        nav_contact: "Yhteys",
-        hero_img_alt: "Kuvitus Eliaksesta haalareissa ja sauvan kanssa",
-        hero_title: "Heips! Elias täällä.",
-        hero_q1: "Elikkäs",
-        hero_p1: "Teekkari, psykologi, koodari, filosofi, pedagogi, lentokoneapmekaanikkoaliupseeri - anything you want.",
-        hero_p2: "Pääaineena informaatioverkostot ja elämänasenteena ennakkoluulottomuus. Hommat siis hoituu alalta kuin alalta.",
-        hero_p3: "Yhden puolivuotisen verran sukelsin hävittäjätekniikkaan Lapissa ja toisen musiikkipedagogiikkaan lahtelaisella yläasteella. Toisaalta tulipa viime vuoden kesä istuttua toimistossa seurana vain neljä tietokonetta, dataa ja kahvikuppi.",
-        hero_q2: "Jotain konkretiaa",
-        hero_p4: "404 hupsista, konkretiaa ei löytynytkään! Tai noh, ehkä jotain...",
-        scroll_aria: "Siirry projekteihin",
-        video_fallback: "Selaimesi ei tue videotoistoa.",
-        p1_title: "HSL verkkokamppanja",
-        p1_desc: "Osana kouluprojektia askarreltu verkkokampanja, joka mukailee HSL:n visuaalisa ilmettä. Kenties konkreettisin osoitus siitä, että jotain on tullut koodin parissa tehtyä. Ihan mukavasti sai ainaki jollain tasolla haltuun HTML, CSS, JS(X), REACT ja kaverit.",
-        p1_link: "Saa käydä vakoilemassa >",
-        p2_img_alt: "Kuvakaappaus projektista 2",
-        p2_title: "Phuksikapteeni",
-        p2_desc: "Jos tämän vapaaehtoistöistä hupaisimman naamioi pöhinäsanoihin, niin opettaahan tää homma ihan todella paljon tapahtumatuotantoa, projektinhallintaa, johtamista ja tiimityötä. Niitä, jos jotain ainakin osaan!",
-        p3_img_alt: "Kuvakaappaus projektista 3",
-        p3_title: "Muut työt",
-        p3_meta: "Pitkin poikin",
-        p3_desc: "Onpahan tullut käsiteltyä massadataa Merivoimille, väännettyä muttereita ilmavoimille ja optimoitua tilausten käsittelyä Airamille. Tarkemmat tiedot löytyypi linkkarista.",
-        p3_link: "Katsopas sieltä >",
-        p4_tag: "Miksi minä? Miksi edes haen?",
-        p4_title: "Noniin otetaanpas hetki vakavasti",
-        p4_desc1: "Koulun kurssit ovat lopulta opettaneet vain tämän kaltaisen staattisen portfoliosivun askartelua. Haluaisin vilpittömästi jonakin päivänä väittää, että osaan väkertää jotakin oikeasti toimivaa ja hyödyllistä. Sitä Saunasense vaikuttaa olevan, joten olis lysti päästä tiimiin mukaan puuhailemaan!",
-        p4_desc2: "Tässäpä siis tarjolla eräänlainen multitaskailija, hommailija ja innostuja. Toki myös vahva sauna-enjoyer...",
-        footer_img_alt: "Kuvitus Eliaksesta",
-        footer_title: "Joops, sitte nää perusjutut",
-        btn_email: "Sähköposti",
-        label_email: "Sähköposti",
-        btn_phone: "Puhelin",
-        label_phone: "Puhelinnumero",
-        btn_copy: "Kopioi",
-        btn_copied: "Kopioitu!",
-        btn_close: "Sulje",
-        copy_1: "© Tärkein inspiraatio visuaaliseen ilmeeseen ja intertekstuaalinen viittaus: konstanen.fi",
-        copy_2: "Sivuston tuottamiseen on käytetty viimeisen illan aikapaineesta johtuen erilaisia vibe-työkaluja.",
-        copy_3: "(Sivustoa on käytetty vain Harvian työnhakuun)"
-      },
-      en: {
-        page_title: "Elias looking for work",
-        nav_who: "Who?",
-        nav_projects: "Projects",
-        nav_contact: "Contact",
-        hero_img_alt: "Illustration of Elias in student overalls with a staff",
-        hero_title: "Hey! Elias here.",
-        hero_q1: "So basically",
-        hero_p1: "Tech student, psychologist, coder, philosopher, pedagogue, aircraft assistant mechanic NCO — anything you want.",
-        hero_p2: "Majoring in Information Networks with an open-minded attitude toward life. In short, I get things done across pretty much any field.",
-        hero_p3: "I spent one six-month stint diving into fighter jet engineering in Lapland, and another teaching music at a middle school in Lahti. Then again, last summer I sat in an office with only four computers, a pile of data, and a coffee mug for company.",
-        hero_q2: "Something concrete",
-        hero_p4: "404 oops, no concrete evidence found! Or well, maybe a little...",
-        scroll_aria: "Scroll to projects",
-        video_fallback: "Your browser does not support video playback.",
-        p1_title: "HSL Web Campaign",
-        p1_desc: "A web campaign crafted as part of a school project, mimicking the visual identity of HSL (Helsinki Region Transport). Probably the most concrete proof that I've actually done something with code. Managed to get a decent grip on HTML, CSS, JS(X), React, and friends.",
-        p1_link: "Feel free to snoop around >",
-        p2_img_alt: "Photo from freshman captain role",
-        p2_title: "Freshman Captain (Phuksikapteeni)",
-        p2_desc: "If you dress up this most fun of volunteer gigs in corporate buzzwords, it actually teaches a ton about event production, project management, leadership, and teamwork. If nothing else, I've definitely got those covered!",
-        p3_img_alt: "Photo from aircraft mechanic duties",
-        p3_title: "Other Work",
-        p3_meta: "Here and there",
-        p3_desc: "I've crunched big data for the Finnish Navy, turned wrenches for the Air Force, and optimized order processing for Airam. More details over on LinkedIn.",
-        p3_link: "Check it out >",
-        p4_tag: "Why me? Why am I even applying?",
-        p4_title: "Alright, let's get serious for a second",
-        p4_desc1: "At the end of the day, university courses have mostly taught me how to piece together static portfolio sites like this one. I genuinely want to be able to say one day that I can build something truly functional and useful. That's exactly what Saunasense seems to be, so it would be awesome to join the team and get tinkering!",
-        p4_desc2: "So here's a multitasker, doer, and all-around enthusiast at your service. And obviously a dedicated sauna enjoyer...",
-        footer_img_alt: "Illustration of Elias",
-        footer_title: "Right, now for the essentials",
-        btn_email: "Email",
-        label_email: "Email",
-        btn_phone: "Phone",
-        label_phone: "Phone number",
-        btn_copy: "Copy",
-        btn_copied: "Copied!",
-        btn_close: "Close",
-        copy_1: "© Main visual inspiration and intertextual reference: konstanen.fi",
-        copy_2: "Various vibe-coding tools were used to build this site due to last-evening time pressure.",
-        copy_3: "(This site has only been used for applying to Harvia)"
-      }
-    };
-
-    let currentLang = 'fi';
-
-    function setLanguage(lang) {
-      if (!translations[lang]) return;
-      currentLang = lang;
-      localStorage.setItem('site_lang', lang);
-
-      document.documentElement.lang = lang;
-      document.title = translations[lang].page_title;
-
-      // Päivitä tekstisisällöt
-      document.querySelectorAll('[data-i18n]').forEach(el => {
-        const key = el.getAttribute('data-i18n');
-        if (translations[lang][key]) {
-          el.textContent = translations[lang][key];
-        }
-      });
-
-      // Päivitä kuvien alt-tekstit
-      document.querySelectorAll('[data-i18n-alt]').forEach(el => {
-        const key = el.getAttribute('data-i18n-alt');
-        if (translations[lang][key]) {
-          el.alt = translations[lang][key];
-        }
-      });
-
-      // Päivitä aria-label-attribuutit
-      document.querySelectorAll('[data-i18n-aria]').forEach(el => {
-        const key = el.getAttribute('data-i18n-aria');
-        if (translations[lang][key]) {
-          el.setAttribute('aria-label', translations[lang][key]);
-        }
-      });
-
-      // Päivitä kielinappien aktiivinen tila
-      document.querySelectorAll('.lang-btn').forEach(btn => {
-        btn.classList.toggle('active', btn.getAttribute('data-lang') === lang);
-      });
-    }
-
-    function toggleContact(id) {
-      const card = document.getElementById(id);
-      card.classList.toggle('open');
-    }
-
-    function copyText(text, btn) {
-      navigator.clipboard.writeText(text);
-      btn.textContent = translations[currentLang].btn_copied;
-      setTimeout(() => {
-        btn.textContent = translations[currentLang].btn_copy;
-      }, 1800);
-    }
-
-    // Lataa aiemmin valittu kieli (oletus: suomi)
-    document.addEventListener('DOMContentLoaded', () => {
-      const savedLang = localStorage.getItem('site_lang') || 'fi';
-      if (savedLang !== 'fi') {
-        setLanguage(savedLang);
-      }
-    });
-  </script>
 
 </body>
 </html>
