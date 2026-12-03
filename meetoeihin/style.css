@@ -21,6 +21,7 @@
 
 html {
   scroll-behavior: smooth;
+  font-size: 17.5px; /* Kasvatettu perusfonttikokoa hieman (oletus 16px) */
 }
 
 body {
@@ -34,7 +35,7 @@ body {
     radial-gradient(circle at 75% 88%, rgba(255, 255, 255, 0.03) 0%, transparent 45%);
   background-attachment: fixed;
   color: var(--text-color);
-  line-height: 1.6;
+  line-height: 1.65;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -63,7 +64,7 @@ body {
 
 .logo {
   font-weight: 800;
-  font-size: 1.35rem;
+  font-size: 1.4rem;
   text-decoration: none;
   color: var(--accent-color);
   letter-spacing: -0.5px;
@@ -79,7 +80,7 @@ body {
   text-decoration: none;
   color: var(--text-color);
   font-weight: 600;
-  font-size: 1rem;
+  font-size: 1.05rem;
   padding: 6px 4px;
   transition: color 0.2s;
 }
@@ -118,18 +119,13 @@ body {
   mix-blend-mode: lighten;
 }
 
-/* Teemaosioiden hahmot */
-.standing-character.theme-character {
-  max-width: 190px;
-}
-
 /* Footerin kuva pienempänä */
 .standing-character.footer-character {
   max-width: 90px;
 }
 
 .hero-text h1 {
-  font-size: 2.75rem;
+  font-size: 2.85rem;
   line-height: 1.15;
   letter-spacing: -1px;
   margin-bottom: 20px;
@@ -137,7 +133,7 @@ body {
 }
 
 .hero-text p {
-  font-size: 1.1rem;
+  font-size: 1.12rem;
   margin-bottom: 16px;
   color: var(--text-secondary);
 }
@@ -173,7 +169,7 @@ body {
   display: grid;
   grid-template-columns: auto 1fr;
   gap: 44px;
-  align-items: center;
+  align-items: stretch; /* Venyttää kuvakontin tekstipalkin korkuiseksi */
 }
 
 /* Vuorotteleva asettelu */
@@ -183,6 +179,23 @@ body {
 
 .project-card.reverse .project-media {
   order: 2;
+}
+
+/* Teemaosioiden hahmot: skaalautuvat vieressä olevan tekstipalkin korkeuden mukaan */
+.project-card .project-media {
+  position: relative;
+}
+
+.standing-character.theme-character {
+  width: auto;
+  max-width: 340px;
+  height: 100%;
+  max-height: 380px;
+  object-fit: contain;
+  mix-blend-mode: normal;
+  filter: 
+    drop-shadow(0 0 6px rgba(0, 230, 118, 0.7))
+    drop-shadow(0 0 18px rgba(0, 230, 118, 0.35));
 }
 
 /* Pelkän tekstin projektiosio (ilman kuvaa) */
@@ -240,21 +253,28 @@ body {
   display: block;
 }
 
+.project-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
 .project-info h2 {
-  font-size: 1.8rem;
+  font-size: 1.85rem;
   letter-spacing: -0.5px;
   margin-bottom: 6px;
   color: var(--text-color);
 }
 
 .project-meta {
-  font-size: 0.95rem;
+  font-size: 0.98rem;
   color: var(--accent-color);
   font-weight: 600;
   margin-bottom: 16px;
 }
 
 .project-desc {
+  font-size: 1.05rem;
   margin-bottom: 18px;
   color: var(--text-secondary);
 }
@@ -269,7 +289,7 @@ body {
   text-decoration: none;
   color: var(--text-color);
   font-weight: 700;
-  font-size: 0.95rem;
+  font-size: 0.98rem;
   border-bottom: 2px solid var(--accent-color);
   padding-bottom: 2px;
   transition: color 0.2s;
@@ -409,6 +429,10 @@ body {
 
 /* Mobiiliresponsiivisuus */
 @media (max-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+
   .nav-links {
     gap: 16px;
   }
@@ -427,7 +451,10 @@ body {
 
   .standing-character,
   .standing-character.theme-character {
-    max-width: 180px;
+    width: 100%;
+    height: auto;
+    max-width: 210px;
+    max-height: none;
   }
 
   .standing-character.footer-character {
